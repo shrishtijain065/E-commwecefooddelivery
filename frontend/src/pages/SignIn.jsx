@@ -57,7 +57,7 @@ function SignIn() {
                     <div className="inline-block px-4 py-1.5 mb-4 bg-orange-50 rounded-full border border-orange-100">
                         <span className="text-[10px] font-black text-[#ff4d2d] uppercase tracking-[0.2em]">Welcome Back</span>
                     </div>
-                    <h1 className='text-5xl font-black italic text-gray-900 tracking-tighter mb-2'>Vingo</h1>
+                    <h1 className='text-5xl font-black italic text-gray-900 tracking-tighter mb-2'>QuickBite</h1>
                     <p className='text-gray-400 text-xs font-bold uppercase tracking-widest'>Your favorite meals, just a click away</p>
                 </div>
 
@@ -138,7 +138,7 @@ function SignIn() {
 
                     {/* Footer Toggle */}
                     <p className='text-center mt-10 text-[10px] font-bold text-gray-400 uppercase tracking-[0.1em]'>
-                        New to Vingo? <span className='text-[#ff4d2d] cursor-pointer font-black ml-1 hover:underline underline-offset-4' onClick={() => navigate("/signup")}>Create Account</span>
+                        New to QuickBite? <span className='text-[#ff4d2d] cursor-pointer font-black ml-1 hover:underline underline-offset-4' onClick={() => navigate("/signup")}>Create Account</span>
                     </p>
                 </div>
 
